@@ -1,8 +1,8 @@
 {
-  "latest_version": "1.0.4+28",
+  "latest_version": "1.0.7+32",
   "min_supported_version": "1.0.0",
-  "update_message": "새 버전이 나왔어요! 문어 수리공과 갯민숭 화가가 새 모습으로 찾아와요.",
-  "update_message_en": "A new version is here! The octopus fixer and the painter sea slug have a fresh new look.",
+  "update_message": "새 버전이 나왔어요! 덤보에게 아침·점심·저녁을 직접 먹여 주고, 아기 고래와 함께 헤엄쳐 보세요.",
+  "update_message_en": "A new version is here! Feed Dumbo breakfast, lunch and dinner, and go for a swim with a baby whale.",
   "ios_store_url": "https://apps.apple.com/app/id6838273141",
   "android_store_url": "https://play.google.com/store/apps/details?id=com.dumboworld.app"
 }
