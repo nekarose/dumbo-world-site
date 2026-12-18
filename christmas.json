@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "start_local": "2026-12-24",
+  "end_local_exclusive": "2026-12-27",
+  "snow": true,
+  "outfits": true
+}
