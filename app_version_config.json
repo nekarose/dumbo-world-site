@@ -1,8 +1,8 @@
 {
-  "latest_version": "1.1.0+36",
+  "latest_version": "1.2.0+37",
   "min_supported_version": "1.0.0",
-  "update_message": "아기 고래와 산책하고 앞마당을 넓혀 보세요. 남는 열매는 복어 상점에서 진주로 바꿀 수 있어요.",
-  "update_message_en": "Take a swim with the baby whale and expand your yard. Trade extra fruit for pearls at the puffer’s shop.",
+  "update_message": "매일 바뀌는 표류물과 곡괭이로 캐는 광맥, 빛고래 전시관이 생겼어요. 새 재화 조개 동전도 만나 보세요.",
+  "update_message_en": "Daily drift, pickaxe mining and the Light Whale Exhibit are here. Say hello to shell coins, too.",
   "ios_store_url": "https://apps.apple.com/app/id6838273141",
   "android_store_url": "https://play.google.com/store/apps/details?id=com.dumboworld.app"
 }
