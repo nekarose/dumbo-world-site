@@ -1,7 +1,8 @@
 {
   "enabled": true,
   "start_local": "2026-12-24",
-  "end_local_exclusive": "2026-12-27",
+  "end_local_exclusive": "2027-01-01",
   "snow": true,
-  "outfits": true
+  "outfits": true,
+  "santa": true
 }
