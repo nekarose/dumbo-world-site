@@ -1,8 +1,8 @@
 {
-  "latest_version": "2.0.0+38",
+  "latest_version": "2.1.0+41",
   "min_supported_version": "1.0.0",
-  "update_message": "바다 마을이 생겼어요. 갯가재 목수와 집을 짓고 이웃을 마당으로 초대해 보세요.",
-  "update_message_en": "A village under the sea is here. Build homes with the carpenter and invite your neighbors.",
+  "update_message": "바다에 산호를 심고 물살을 타 보세요. 뜻밖의 손님도 찾아와요.",
+  "update_message_en": "Plant coral, ride the currents and meet surprise visitors.",
   "ios_store_url": "https://apps.apple.com/app/id6838273141",
   "android_store_url": "https://play.google.com/store/apps/details?id=com.dumboworld.app"
 }
