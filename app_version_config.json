@@ -1,8 +1,9 @@
 {
-  "latest_version": "2.1.0+41",
+  "latest_version": "2.2.0+42",
   "min_supported_version": "1.0.0",
-  "update_message": "바다에 산호를 심고 물살을 타 보세요. 뜻밖의 손님도 찾아와요.",
-  "update_message_en": "Plant coral, ride the currents and meet surprise visitors.",
+  "update_message": "산호를 심고 물살을 타 보세요. 처음 시작하는 길도 더 쉬워졌어요.",
+  "update_message_en": "Plant coral and ride the currents. Getting started is easier, too.",
+  "update_message_ja": "サンゴを植えて、潮流に乗ってみましょう。はじめの一歩もわかりやすくなりました。",
   "ios_store_url": "https://apps.apple.com/app/id6838273141",
   "android_store_url": "https://play.google.com/store/apps/details?id=com.dumboworld.app"
 }
