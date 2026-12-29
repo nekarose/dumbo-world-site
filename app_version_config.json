@@ -1,9 +1,10 @@
 {
-  "latest_version": "2.2.0+42",
+  "latest_version": "2.3.0+44",
   "min_supported_version": "1.0.0",
-  "update_message": "산호를 심고 물살을 타 보세요. 처음 시작하는 길도 더 쉬워졌어요.",
-  "update_message_en": "Plant coral and ride the currents. Getting started is easier, too.",
-  "update_message_ja": "サンゴを植えて、潮流に乗ってみましょう。はじめの一歩もわかりやすくなりました。",
+  "update_message": "다시 들어오면 덤보가 할 일을 알려 줘요. 동굴 이야기도 늘었어요.",
+  "update_message_en": "Dumbo now suggests what to do when you return, and the caves have new stories.",
+  "update_message_ja": "もどってくると、ダンボがすることを教えてくれます。洞窟のお話も増えました。",
+  "update_message_zh": "回到遊戲時，Dumbo 會告訴你可以做什麼。洞窟的故事也變多了，還支援繁體中文！",
   "ios_store_url": "https://apps.apple.com/app/id6838273141",
   "android_store_url": "https://play.google.com/store/apps/details?id=com.dumboworld.app"
 }
