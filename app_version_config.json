@@ -1,10 +1,10 @@
 {
-  "latest_version": "2.4.0+45",
+  "latest_version": "2.5.0+46",
   "min_supported_version": "1.0.0",
-  "update_message": "넓은 바다에 고래상어가 나타났어요. 바다에서도 미니맵을 볼 수 있어요.",
-  "update_message_en": "A whale shark has appeared in the wide sea, and the minimap now works there too.",
-  "update_message_ja": "広い海にジンベエザメがあらわれました。海でもミニマップが見られます。",
-  "update_message_zh": "遼闊的大海出現了鯨鯊，在海裡也能看小地圖了！",
+  "update_message": "큰 푸른 가오리 이야기를 새로 다듬었어요. 그늘 아귀와의 만남도 더 생생해졌어요.",
+  "update_message_en": "The great blue ray's story has been reworked, and meeting the gloom angler feels more alive.",
+  "update_message_ja": "大きな青いエイのお話を作り直しました。かげのアンコウとの出会いも、もっと生き生きしました。",
+  "update_message_zh": "重新打造了藍色大魟魚的故事，與幽影鮟鱇的相遇也更加生動了！",
   "ios_store_url": "https://apps.apple.com/app/id6838273141",
   "android_store_url": "https://play.google.com/store/apps/details?id=com.dumboworld.app"
 }
