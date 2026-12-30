@@ -1,10 +1,10 @@
 {
-  "latest_version": "2.3.0+44",
+  "latest_version": "2.4.0+45",
   "min_supported_version": "1.0.0",
-  "update_message": "다시 들어오면 덤보가 할 일을 알려 줘요. 동굴 이야기도 늘었어요.",
-  "update_message_en": "Dumbo now suggests what to do when you return, and the caves have new stories.",
-  "update_message_ja": "もどってくると、ダンボがすることを教えてくれます。洞窟のお話も増えました。",
-  "update_message_zh": "回到遊戲時，Dumbo 會告訴你可以做什麼。洞窟的故事也變多了，還支援繁體中文！",
+  "update_message": "넓은 바다에 고래상어가 나타났어요. 바다에서도 미니맵을 볼 수 있어요.",
+  "update_message_en": "A whale shark has appeared in the wide sea, and the minimap now works there too.",
+  "update_message_ja": "広い海にジンベエザメがあらわれました。海でもミニマップが見られます。",
+  "update_message_zh": "遼闊的大海出現了鯨鯊，在海裡也能看小地圖了！",
   "ios_store_url": "https://apps.apple.com/app/id6838273141",
   "android_store_url": "https://play.google.com/store/apps/details?id=com.dumboworld.app"
 }
